@@ -1,0 +1,662 @@
+[
+  {
+    "id": 1,
+    "section": "English Grammar",
+    "prompt": "Neither of the two proposals ___ ready for approval.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have been"
+    ]
+  },
+  {
+    "id": 2,
+    "section": "English Grammar",
+    "prompt": "By the time the meeting began, Priya ___ the report.",
+    "options": [
+      "has completed",
+      "had completed",
+      "will complete",
+      "completes"
+    ]
+  },
+  {
+    "id": 3,
+    "section": "English Grammar",
+    "prompt": "Choose the correct article: She gave ___ honest explanation.",
+    "options": [
+      "a",
+      "the",
+      "no article",
+      "an"
+    ]
+  },
+  {
+    "id": 4,
+    "section": "English Grammar",
+    "prompt": "Which sentence uses punctuation correctly?",
+    "options": [
+      "After, lunch we reviewed the agenda.",
+      "After lunch we reviewed, the agenda.",
+      "After lunch we, reviewed the agenda.",
+      "After lunch, we reviewed the agenda."
+    ]
+  },
+  {
+    "id": 5,
+    "section": "English Grammar",
+    "prompt": "The project manager is responsible ___ coordinating the team.",
+    "options": [
+      "with",
+      "to",
+      "for",
+      "at"
+    ]
+  },
+  {
+    "id": 6,
+    "section": "English Grammar",
+    "prompt": "Choose the grammatically correct phrase.",
+    "options": [
+      "Between you and me",
+      "Between you and I",
+      "Between me and she",
+      "Between I and you"
+    ]
+  },
+  {
+    "id": 7,
+    "section": "English Grammar",
+    "prompt": "Which sentence avoids a dangling modifier?",
+    "options": [
+      "While walking to the office, the weather became cold.",
+      "Having reached the office, the door was locked.",
+      "Walking to the office, the rain started suddenly.",
+      "Walking to the office, Maya noticed the dark clouds."
+    ]
+  },
+  {
+    "id": 8,
+    "section": "English Grammar",
+    "prompt": "Choose the correct passive form of: The team will review the proposal.",
+    "options": [
+      "The proposal will be reviewed by the team.",
+      "The proposal is review by the team.",
+      "The proposal was being reviewed by the team.",
+      "The proposal will reviewed by the team."
+    ]
+  },
+  {
+    "id": 9,
+    "section": "English Grammar",
+    "prompt": "Choose the correct reported speech: Ravi said, “I am working on the task.”",
+    "options": [
+      "Ravi said that he is work on the task.",
+      "Ravi said that he was working on the task.",
+      "Ravi said that I am working on the task.",
+      "Ravi said that he has work on the task."
+    ]
+  },
+  {
+    "id": 10,
+    "section": "English Grammar",
+    "prompt": "Which sentence has correct parallel structure?",
+    "options": [
+      "She enjoys reading, writing, and to solve puzzles.",
+      "She enjoys to read, writing, and solve puzzles.",
+      "She enjoys reading, to write, and solving puzzles.",
+      "She enjoys reading, writing, and solving puzzles."
+    ]
+  },
+  {
+    "id": 11,
+    "section": "Aptitude",
+    "prompt": "A product priced at ₹1,200 is increased by 20% and then reduced by 20%. What is its final price?",
+    "options": [
+      "₹1,180",
+      "₹1,152",
+      "₹1,248",
+      "₹1,200"
+    ]
+  },
+  {
+    "id": 12,
+    "section": "Aptitude",
+    "prompt": "Two quantities are in the ratio 3:5 and their sum is 64. What is the smaller quantity?",
+    "options": [
+      "40",
+      "20",
+      "32",
+      "24"
+    ]
+  },
+  {
+    "id": 13,
+    "section": "Aptitude",
+    "prompt": "A bus travels 150 km at a constant speed of 60 km/h. How long does the journey take?",
+    "options": [
+      "2 hours 30 minutes",
+      "3 hours",
+      "2 hours 15 minutes",
+      "2 hours 45 minutes"
+    ]
+  },
+  {
+    "id": 14,
+    "section": "Aptitude",
+    "prompt": "Find the simple interest on ₹8,000 at 6% per annum for 2.5 years.",
+    "options": [
+      "₹1,200",
+      "₹1,080",
+      "₹960",
+      "₹1,440"
+    ]
+  },
+  {
+    "id": 15,
+    "section": "Aptitude",
+    "prompt": "Worker A can complete a task in 12 days and worker B in 18 days. Working together at their respective rates, how many days are required?",
+    "options": [
+      "9 days",
+      "6 days",
+      "7.2 days",
+      "8 days"
+    ]
+  },
+  {
+    "id": 16,
+    "section": "Aptitude",
+    "prompt": "Find the next term: 4, 9, 19, 39, 79, ___",
+    "options": [
+      "159",
+      "169",
+      "149",
+      "158"
+    ]
+  },
+  {
+    "id": 17,
+    "section": "Aptitude",
+    "prompt": "A bag contains 3 red, 5 blue, and 2 green balls. If one ball is selected uniformly at random, what is the probability that it is blue?",
+    "options": [
+      "3/10",
+      "1/5",
+      "2/5",
+      "1/2"
+    ]
+  },
+  {
+    "id": 18,
+    "section": "Aptitude",
+    "prompt": "What is the arithmetic mean of 18, 22, 26, 30 and 34?",
+    "options": [
+      "28",
+      "25",
+      "26",
+      "24"
+    ]
+  },
+  {
+    "id": 19,
+    "section": "Aptitude",
+    "prompt": "What is the remainder when 3⁴ + 8 is divided by 5?",
+    "options": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ]
+  },
+  {
+    "id": 20,
+    "section": "Aptitude",
+    "prompt": "A retailer buys an item for ₹750 and sells it for ₹900. What is the profit percentage based on cost price?",
+    "options": [
+      "20%",
+      "15%",
+      "25%",
+      "18%"
+    ]
+  },
+  {
+    "id": 21,
+    "section": "Aptitude",
+    "prompt": "What is the smaller angle between the hour and minute hands of a clock at 3:30?",
+    "options": [
+      "90°",
+      "105°",
+      "75°",
+      "60°"
+    ]
+  },
+  {
+    "id": 22,
+    "section": "Aptitude",
+    "prompt": "All Q are R. Some Q are S. Which conclusion necessarily follows?",
+    "options": [
+      "All R are Q.",
+      "All S are Q.",
+      "No R is S.",
+      "Some R are S."
+    ]
+  },
+  {
+    "id": 23,
+    "section": "Aptitude",
+    "prompt": "In how many ways can a chairperson and a secretary be selected from 5 people if no person can occupy both roles?",
+    "options": [
+      "20",
+      "25",
+      "10",
+      "15"
+    ]
+  },
+  {
+    "id": 24,
+    "section": "Aptitude",
+    "prompt": "What is the least common multiple of 12, 18 and 30?",
+    "options": [
+      "90",
+      "180",
+      "120",
+      "360"
+    ]
+  },
+  {
+    "id": 25,
+    "section": "Aptitude",
+    "prompt": "A rectangular room is 18 m long and 12 m wide. What is its floor area?",
+    "options": [
+      "216 m²",
+      "60 m²",
+      "180 m²",
+      "240 m²"
+    ]
+  },
+  {
+    "id": 26,
+    "section": "Aptitude",
+    "prompt": "A principal of ₹10,000 earns compound interest at 10% per year, compounded annually. What is the amount after 2 years?",
+    "options": [
+      "₹12,000",
+      "₹12,100",
+      "₹11,200",
+      "₹11,000"
+    ]
+  },
+  {
+    "id": 27,
+    "section": "Aptitude",
+    "prompt": "A train 180 m long passes a stationary pole at 54 km/h. How long does it take to pass the pole completely?",
+    "options": [
+      "10 seconds",
+      "12 seconds",
+      "18 seconds",
+      "15 seconds"
+    ]
+  },
+  {
+    "id": 28,
+    "section": "Aptitude",
+    "prompt": "In a group of 60 students, 35 know SQL, 28 know Python, and 15 know both. How many know neither?",
+    "options": [
+      "12",
+      "8",
+      "15",
+      "10"
+    ]
+  },
+  {
+    "id": 29,
+    "section": "Aptitude",
+    "prompt": "Four identical machines produce 80 units in 5 hours. How many units can six such machines produce in 3 hours at the same constant rate?",
+    "options": [
+      "80",
+      "72",
+      "96",
+      "60"
+    ]
+  },
+  {
+    "id": 30,
+    "section": "Aptitude",
+    "prompt": "Find the next term in the pattern: 3, 7, 12, 18, ___",
+    "options": [
+      "23",
+      "26",
+      "24",
+      "25"
+    ]
+  },
+  {
+    "id": 31,
+    "section": "Technical",
+    "prompt": "What is printed by this Python code?\n\na = [1, 2]\nb = a\nb.append(3)\nprint(a)",
+    "options": [
+      "[3]",
+      "[1, 2, 3]",
+      "An exception is raised",
+      "[1, 2]"
+    ]
+  },
+  {
+    "id": 32,
+    "section": "Technical",
+    "prompt": "For a Python dictionary with a well-distributed hash function, what is the average-case time complexity of looking up a key?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(1)",
+      "O(n²)"
+    ]
+  },
+  {
+    "id": 33,
+    "section": "Technical",
+    "prompt": "Which object-oriented programming principle groups data and related methods while controlling access to internal state?",
+    "options": [
+      "Recursion",
+      "Polymorphism",
+      "Encapsulation",
+      "Inheritance"
+    ]
+  },
+  {
+    "id": 34,
+    "section": "Technical",
+    "prompt": "Why is a base case essential in a recursive function?",
+    "options": [
+      "It provides a condition that stops further recursive calls.",
+      "It eliminates the need for return values.",
+      "It always makes the function run in constant time.",
+      "It automatically caches every intermediate value."
+    ]
+  },
+  {
+    "id": 35,
+    "section": "Technical",
+    "prompt": "What is the worst-case time complexity of binary search on a sorted array of n elements?",
+    "options": [
+      "O(n log n)",
+      "O(1)",
+      "O(n)",
+      "O(log n)"
+    ]
+  },
+  {
+    "id": 36,
+    "section": "Technical",
+    "prompt": "Which data structure naturally supports last-in, first-out (LIFO) access?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Hash map",
+      "Trie"
+    ]
+  },
+  {
+    "id": 37,
+    "section": "Technical",
+    "prompt": "Which algorithm finds shortest paths in an unweighted graph from a single starting vertex?",
+    "options": [
+      "Binary search",
+      "Breadth-first search",
+      "Insertion sort",
+      "Depth-first search in any order"
+    ]
+  },
+  {
+    "id": 38,
+    "section": "Technical",
+    "prompt": "Which SQL clause filters grouped rows based on an aggregate function such as COUNT(*)?",
+    "options": [
+      "HAVING",
+      "WHERE",
+      "LIMIT",
+      "ORDER BY"
+    ]
+  },
+  {
+    "id": 39,
+    "section": "Technical",
+    "prompt": "Which property must a relational primary key satisfy?",
+    "options": [
+      "It uniquely identifies each row and cannot be NULL.",
+      "It may contain duplicates.",
+      "It must always be a string.",
+      "It must be a foreign key."
+    ]
+  },
+  {
+    "id": 40,
+    "section": "Technical",
+    "prompt": "Which SQL join preserves every row from the left table even when there is no matching row in the right table?",
+    "options": [
+      "Only a self join",
+      "CROSS JOIN",
+      "LEFT JOIN",
+      "INNER JOIN"
+    ]
+  },
+  {
+    "id": 41,
+    "section": "Technical",
+    "prompt": "Why is database normalization commonly used?",
+    "options": [
+      "To replace all tables with one large document",
+      "To disable relational constraints",
+      "To deliberately duplicate every column",
+      "To reduce redundancy and update anomalies"
+    ]
+  },
+  {
+    "id": 42,
+    "section": "Technical",
+    "prompt": "Which ACID property ensures that either all operations in a transaction succeed or none of them take effect?",
+    "options": [
+      "Consistency",
+      "Atomicity",
+      "Durability",
+      "Isolation"
+    ]
+  },
+  {
+    "id": 43,
+    "section": "Technical",
+    "prompt": "Which statement best describes threads within the same process?",
+    "options": [
+      "Each thread always runs on a separate machine.",
+      "Threads always have independent process identifiers and address spaces.",
+      "Threads cannot communicate with one another.",
+      "Threads typically share the process address space but have separate stacks."
+    ]
+  },
+  {
+    "id": 44,
+    "section": "Technical",
+    "prompt": "Which situation is an example of a deadlock?",
+    "options": [
+      "A processor switches between runnable tasks.",
+      "A thread briefly waits for disk input.",
+      "Two tasks each hold a resource and wait indefinitely for the resource held by the other.",
+      "One task finishes before another begins."
+    ]
+  },
+  {
+    "id": 45,
+    "section": "Technical",
+    "prompt": "Which HTTP status code most directly indicates that a resource was successfully created?",
+    "options": [
+      "404",
+      "200",
+      "201",
+      "204"
+    ]
+  },
+  {
+    "id": 46,
+    "section": "Technical",
+    "prompt": "Which transport protocol provides a reliable, ordered byte stream with acknowledgements?",
+    "options": [
+      "ARP",
+      "TCP",
+      "IP",
+      "UDP"
+    ]
+  },
+  {
+    "id": 47,
+    "section": "Technical",
+    "prompt": "What is the primary function of DNS?",
+    "options": [
+      "Assigning every host a MAC address",
+      "Compressing web page images",
+      "Encrypting all network traffic",
+      "Resolving domain names to records such as IP addresses"
+    ]
+  },
+  {
+    "id": 48,
+    "section": "Technical",
+    "prompt": "Which HTTP method is defined with idempotent semantics and is commonly used to replace a resource at a known URI?",
+    "options": [
+      "PUT",
+      "POST",
+      "CONNECT",
+      "PATCH in every implementation"
+    ]
+  },
+  {
+    "id": 49,
+    "section": "Technical",
+    "prompt": "What is the main purpose of a feature branch in Git?",
+    "options": [
+      "To isolate related changes before integrating them",
+      "To automatically deploy every commit",
+      "To prevent all merges",
+      "To permanently delete the main branch"
+    ]
+  },
+  {
+    "id": 50,
+    "section": "Technical",
+    "prompt": "Which sorting algorithm guarantees O(n log n) worst-case time in its standard comparison-based implementation?",
+    "options": [
+      "Bubble sort",
+      "Insertion sort",
+      "Merge sort",
+      "Selection sort"
+    ]
+  },
+  {
+    "id": 51,
+    "section": "Technical",
+    "prompt": "What distinguishes supervised learning from unsupervised learning?",
+    "options": [
+      "It uses only random features.",
+      "It requires every model to be a neural network.",
+      "It learns from examples paired with target labels or values.",
+      "It never uses training data."
+    ]
+  },
+  {
+    "id": 52,
+    "section": "Technical",
+    "prompt": "A model performs exceptionally well on its training data but poorly on unseen examples. What is the most likely issue?",
+    "options": [
+      "Overfitting",
+      "Class labels are always absent",
+      "Underflow",
+      "Perfect generalization"
+    ]
+  },
+  {
+    "id": 53,
+    "section": "Technical",
+    "prompt": "What is a common purpose of a validation dataset?",
+    "options": [
+      "To remove the need for evaluation",
+      "To store production passwords",
+      "To tune hyperparameters and compare model choices during development",
+      "To train repeatedly on the final holdout observations"
+    ]
+  },
+  {
+    "id": 54,
+    "section": "Technical",
+    "prompt": "A classifier produces 40 true positives and 10 false positives. What is its precision?",
+    "options": [
+      "0.25",
+      "0.75",
+      "0.40",
+      "0.80"
+    ]
+  },
+  {
+    "id": 55,
+    "section": "Technical",
+    "prompt": "A classifier detects 60 of 75 actual positive examples. What is its recall?",
+    "options": [
+      "0.20",
+      "0.75",
+      "0.80",
+      "0.60"
+    ]
+  },
+  {
+    "id": 56,
+    "section": "Technical",
+    "prompt": "Why can feature scaling be important for a distance-based model such as k-nearest neighbors?",
+    "options": [
+      "It makes all features identical.",
+      "Features with large numerical ranges may otherwise dominate the distance.",
+      "It guarantees perfect accuracy.",
+      "It eliminates the need for labeled examples."
+    ]
+  },
+  {
+    "id": 57,
+    "section": "Technical",
+    "prompt": "Which practice prevents data leakage when standardizing numerical features?",
+    "options": [
+      "Fit a new scaler on each individual class label.",
+      "Fit the scaler on the entire dataset before splitting.",
+      "Fit the scaler on training data and use those parameters on other splits.",
+      "Choose scale parameters using future production labels."
+    ]
+  },
+  {
+    "id": 58,
+    "section": "Technical",
+    "prompt": "What does regularization commonly encourage in a machine-learning model?",
+    "options": [
+      "Removal of all objective functions.",
+      "Larger weights without restriction.",
+      "Use of future outcomes as input features.",
+      "Reduced model complexity through a penalty or constraint."
+    ]
+  },
+  {
+    "id": 59,
+    "section": "Technical",
+    "prompt": "In retrieval-augmented generation (RAG), what is the main role of the retrieval stage?",
+    "options": [
+      "To replace all user input with random tokens.",
+      "To fetch relevant source material for the model to use as context.",
+      "To disable the model's ability to generate text.",
+      "To permanently change the model's weights on every query."
+    ]
+  },
+  {
+    "id": 60,
+    "section": "Technical",
+    "prompt": "Why are vector embeddings useful for semantic search?",
+    "options": [
+      "They make every document have the same meaning.",
+      "They store raw passwords as plain text.",
+      "They guarantee that every retrieved document is factually correct.",
+      "They represent content numerically so similarity metrics can rank related items."
+    ]
+  }
+]
